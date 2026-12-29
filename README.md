@@ -4,7 +4,15 @@
 
 I lead business and technical teams through system changes, from requirements and product decisions to launch and ongoing operations. My work spans platform migrations, analytics, ERP discovery, and regulated reporting.
 
-[Portfolio](https://www.richcouch.com/) · [Résumé](https://www.richcouch.com/resume) · [LinkedIn](https://www.linkedin.com/in/richcouch) · [Contact](mailto:organizewithrich@gmail.com)
+[Portfolio](https://www.richcouch.com/) · [Résumé](https://www.richcouch.com/resume) · [LinkedIn](https://www.linkedin.com/in/richcouch) · [Contact](mailto:emailrichcouch@gmail.com)
+
+## AI projects
+
+I direct AI agents and check their work. Claude and Codex write the code.
+
+- **[Second Read](https://www.richcouch.com/second-read)**, a Claude skill anyone can download. It makes an AI assistant check a status report against itself: the totals, the dates, the overall color, the open items nobody owns. In a small test with made-up reports, Claude Sonnet found all 104 planted mistakes with it and flagged none of 21 clean reports.
+- **[Go-live study](https://www.richcouch.com/go-live)**. Two Claude models read 1,393 federal audit findings and sorted why new systems fail: 801 cases. Code checked every quote, and a third reading settled every disagreement.
+- **AI agents with one shared context layer**. Claude, ChatGPT and Codex read the same records and hand work to each other through them. I set what an agent may do alone and what waits for me. Every scheduled run logs what it did and what it couldn't do.
 
 ## California Power Mix
 
@@ -33,8 +41,8 @@ The case studies explain the work, decisions, and outcomes behind those summarie
 
 I start by understanding the business problem and the people who need the result. I bring requirements, dependencies, and decisions into a delivery plan, then stay involved through launch and ongoing operations.
 
-Based in Albany, California. Open to Senior Program Manager and Technical Program Manager roles, including California remote and Bay Area hybrid opportunities.
+Based in Albany, California. Open to senior program, implementation and engagement roles, including AI adoption and customer education. Full-time or W-2 contract, Bay Area or remote.
 
-[View my résumé](https://www.richcouch.com/resume) or [get in touch](mailto:organizewithrich@gmail.com).
+[View my résumé](https://www.richcouch.com/resume) or [get in touch](mailto:emailrichcouch@gmail.com).
 
 
